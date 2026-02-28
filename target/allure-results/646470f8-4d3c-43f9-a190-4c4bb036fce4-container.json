@@ -1,0 +1,1 @@
+{"uuid":"646470f8-4d3c-43f9-a190-4c4bb036fce4","name":"Успешная регистрация нового пользователя","children":["ac5d79dd-95ab-4d8e-b3ff-345133e2798b"],"befores":[],"afters":[{"name":"cleanUp","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1772271461452,"stop":1772271462305}],"start":1772271457447,"stop":1772271462305}
